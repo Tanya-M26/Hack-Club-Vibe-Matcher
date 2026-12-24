@@ -49,7 +49,7 @@ while True:
     def check_answer():
         while True:
             print("")
-            answer = input("Please enter your answer (a, b or c) : ").lower().strip()
+            answer = input("Please enter your answer (a, b, or c) : ").lower().strip()
             if answer in ["a", "b", "c"]:
                 return answer
             time.sleep(1)
