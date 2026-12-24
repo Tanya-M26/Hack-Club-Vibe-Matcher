@@ -77,6 +77,8 @@ while True:
                 wild += 1
 
         if chill >= mix and chill >= wild:
+            print("")
+            print("Analyzing results...")
             time.sleep(1)
             print("")
             print("""You are a quiet visionary. You can decide to save the day when you want to, but you need to be understood more by people around you. 
@@ -86,6 +88,8 @@ while True:
             """)
 
         elif mix >= chill and mix >= wild:
+            print("")
+            print("Analyzing results...")
             time.sleep(1)
             print("")
             print("""You are a true wildcard who drives well in many of life's lanes.
@@ -95,6 +99,8 @@ while True:
             """)
 
         else:
+            print("")
+            print("Analyzing results...")
             time.sleep(1)
             print("")
             print("""You are the main character or the soul of parties. Don't you ever get tired smiling? Keep it up for it is rare and it will take you places.
