@@ -54,6 +54,7 @@ while True:
                 return answer
             time.sleep(1)
             print("Oops! Please answer a, b, or c.")
+            print("")
 
     print("")
     players = int(input("Welcome to the Vibe Matcher! How many users are running this program?"))
@@ -77,6 +78,7 @@ while True:
 
         if chill >= mix and chill >= wild:
             time.sleep(1)
+            print("")
             print("""You are a quiet visionary. You can decide to save the day when you want to, but you need to be understood more by people around you. 
             Celebrity Twin: Billie Eilish or Drake
             Approximate Personality Type: INFJ
@@ -85,6 +87,7 @@ while True:
 
         elif mix >= chill and mix >= wild:
             time.sleep(1)
+            print("")
             print("""You are a true wildcard who drives well in many of life's lanes.
             Celebrity Twin: Zendaya or Tom Holland
             Approximate Personality Type: ENTP
@@ -93,6 +96,7 @@ while True:
 
         else:
             time.sleep(1)
+            print("")
             print("""You are the main character or the soul of parties. Don't you ever get tired smiling? Keep it up for it is rare and it will take you places.
             Celebrity Twin: Charli XCX or Tyler, The Creator
             Approximate Personality Type: ENFP
