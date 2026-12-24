@@ -11,34 +11,34 @@ while True:
     #Questions list
     questions = [
         """
-            1. After a long day
+            1. After a long day you: 
                     a) Relax alone doing whatever
                     b) Socialize with people
                     c) Contemplate life
         """,
 
         """
-            2. Your ideal life pace
+            2. Your ideal life pace: 
                     a) Calm and slow
                     b) Busy and social
                     c) Unpredictable everyday
         """,
 
         """
-                3. Your typical music vibe
+                3. Your typical music vibe:
                     a) Chill / lofi / calm
                     b) Pop / hype / party
                     c) Expiremental / chaotic
         """,
         """
-                4. Your loved ones describe you as
+                4. Your loved ones describe you as:
                     a) Calm
                     b) The Wildcard
                     c) The Clown
         """,
 
         """
-                5. Your ultimate goal in life
+                5. Your ultimate goal in life:
                     a) Build meaningful relationships 
                     b) Make a difference and solve a problem
                     c) Make the most out of life and have fun
